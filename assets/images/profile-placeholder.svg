@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="primaryGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+    <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.05" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Card -->
+  <rect width="400" height="400" rx="32" fill="url(#bgGrad)" />
+  <rect x="3" y="3" width="394" height="394" rx="29" fill="none" stroke="url(#primaryGrad)" stroke-width="2" stroke-opacity="0.3" />
+
+  <!-- Ambient Glow Ring -->
+  <circle cx="200" cy="180" r="110" fill="url(#glowGrad)" />
+  <circle cx="200" cy="180" r="95" fill="none" stroke="url(#primaryGrad)" stroke-width="2" stroke-dasharray="8 6" stroke-opacity="0.4" />
+
+  <!-- Stylized Developer Avatar Silhouette -->
+  <!-- Head -->
+  <circle cx="200" cy="140" r="45" fill="#334155" stroke="url(#primaryGrad)" stroke-width="2.5" />
+  
+  <!-- Modern Hair / Cap accent -->
+  <path d="M 160 135 C 160 100, 240 100, 240 135 C 220 120, 180 120, 160 135 Z" fill="url(#primaryGrad)" opacity="0.9" />
+
+  <!-- Torso / Shoulders -->
+  <path d="M 125 245 C 125 195, 275 195, 275 245 C 275 255, 125 255, 125 245 Z" fill="#334155" stroke="url(#primaryGrad)" stroke-width="2" />
+
+  <!-- Code symbol badge on avatar -->
+  <circle cx="200" cy="205" r="16" fill="#0f172a" stroke="url(#primaryGrad)" stroke-width="2" />
+  <text x="200" y="210" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#38bdf8" text-anchor="middle">&lt;/&gt;</text>
+
+  <!-- Bottom Badge / Caption -->
+  <rect x="60" y="310" width="280" height="42" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="200" y="336" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600" fill="#f8fafc" text-anchor="middle" letter-spacing="0.5">SWAGATA DEBNATH</text>
+  <circle cx="95" cy="331" r="4" fill="#22c55e" />
+</svg>
