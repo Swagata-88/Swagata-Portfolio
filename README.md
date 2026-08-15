@@ -2,7 +2,6 @@
 
 
 <div align="center">
-=======
 A modern, fast, accessible, and production-ready personal developer portfolio website of **Swagata Debnath** (B.Tech Information Technology student at Techno Main Salt Lake, 2025–2029).
 
   <br><br>
