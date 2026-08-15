@@ -1,10 +1,11 @@
 # Swagata Debnath — Personal Developer Portfolio
 
+<HEAD
 <div align="center">
 =======
 A modern, fast, accessible, and production-ready personal developer portfolio website of **Swagata Debnath** (B.Tech Information Technology student at Techno Main Salt Lake, 2025–2029).
-
-
+><br>
+  
   <img src="./assets/images/favicon.svg" alt="SD Logo" width="72" height="72" /><br>
 
   <h3>Modern • Fast • Responsive • Accessible</h3>
