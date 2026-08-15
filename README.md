@@ -1,6 +1,6 @@
 # Swagata Debnath — Personal Developer Portfolio
 
-A modern, fast, accessible, and production-ready personal developer portfolio website for **Swagata Debnath** (B.Tech Information Technology student at Techno Main Salt Lake, 2025–2029).
+A modern, fast, accessible, and production-ready personal developer portfolio website of **Swagata Debnath** (B.Tech Information Technology student at Techno Main Salt Lake, 2025–2029).
 
 Built using **pure HTML5, CSS3, and Vanilla JavaScript ES Modules** with zero backend or framework dependencies.
 
@@ -47,5 +47,3 @@ swagata-portfolio/
     └── resume/
         └── Swagata_Debnath_Resume.pdf # Printable & downloadable PDF resume
 
-
-6. Within seconds, your live personal portfolio website will be live at `https://swagata-portfolio.vercel.app`!
