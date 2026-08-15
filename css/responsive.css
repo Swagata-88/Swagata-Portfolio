@@ -18,6 +18,15 @@
     gap: 32px;
   }
 
+  .skills-3d-layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .skills-3d-viewport {
+    height: 420px;
+  }
+
   .about-grid {
     grid-template-columns: 1fr;
     gap: 32px;
@@ -40,7 +49,6 @@
 
 /* --- Tablet Devices (max-width: 868px) --- */
 @media screen and (max-width: 868px) {
-  /* Navigation Bar Mobile Layout */
   .hamburger {
     display: flex;
   }
@@ -98,19 +106,21 @@
     opacity: 1;
   }
 
-  /* Hero Section Stacking */
   .hero-grid {
     grid-template-columns: 1fr;
     text-align: center;
-    gap: 40px;
+    gap: 36px;
   }
 
   .hero-content {
     order: 1;
   }
 
-  .hero-visual {
+  .hero-visual-column {
     order: 2;
+    max-width: 440px;
+    margin: 0 auto;
+    width: 100%;
   }
 
   .hero-description {
@@ -129,6 +139,20 @@
   .status-pill {
     margin-left: auto;
     margin-right: auto;
+  }
+
+  .skills-control-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .skills-3d-filters {
+    justify-content: center;
+  }
+
+  .skill-view-toggle {
+    justify-content: center;
+    width: 100%;
   }
 
   .projects-grid {
@@ -152,7 +176,7 @@
   }
 
   .section-header {
-    margin-bottom: 40px;
+    margin-bottom: 36px;
   }
 
   .section-title {
@@ -160,11 +184,11 @@
   }
 
   .hero-title {
-    font-size: 2.2rem;
+    font-size: 2.15rem;
   }
 
   .hero-subtitle {
-    font-size: 1.1rem;
+    font-size: 1.05rem;
   }
 
   .hero-description {
@@ -178,6 +202,18 @@
 
   .hero-actions .btn {
     width: 100%;
+  }
+
+  .skills-3d-viewport {
+    height: 360px;
+  }
+
+  .hud-card {
+    padding: 22px 18px;
+  }
+
+  .hud-title {
+    font-size: 1.25rem;
   }
 
   .about-highlights {

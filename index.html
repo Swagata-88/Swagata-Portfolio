@@ -153,8 +153,9 @@
             </div>
           </div>
 
-          <!-- Hero Visual / Developer Card -->
-          <div class="hero-visual">
+          <!-- Hero Visual Column (Profile Card + Developer Terminal) -->
+          <div class="hero-visual-column">
+            <!-- Profile Portrait Card -->
             <div class="profile-card">
               <div class="profile-card-image">
                 <img src="./assets/images/profile.jpg" alt="Swagata Debnath" width="380" height="380" loading="eager" />
@@ -166,6 +167,32 @@
                   <span>Techno Main Salt Lake</span>
                   <span>Batch 2025–2029</span>
                 </div>
+              </div>
+            </div>
+
+            <!-- Interactive CLI Terminal -->
+            <div class="hero-terminal" id="hero-terminal">
+              <div class="term-header">
+                <div class="term-dots">
+                  <span class="term-dot red"></span>
+                  <span class="term-dot yellow"></span>
+                  <span class="term-dot green"></span>
+                </div>
+                <span class="term-title">swagata-portfolio-terminal</span>
+                <span style="font-size: 0.7rem; color: var(--accent-primary);">LIVE</span>
+              </div>
+              <div class="term-body" id="terminal-output"></div>
+              <div class="term-quick-bar">
+                <button type="button" class="term-quick-btn" data-cmd="skills">skills</button>
+                <button type="button" class="term-quick-btn" data-cmd="projects">projects</button>
+                <button type="button" class="term-quick-btn" data-cmd="education">education</button>
+                <button type="button" class="term-quick-btn" data-cmd="resume">resume</button>
+                <button type="button" class="term-quick-btn" data-cmd="contact">contact</button>
+                <button type="button" class="term-quick-btn" data-cmd="clear">clear</button>
+              </div>
+              <div class="term-input-container">
+                <span class="term-prompt-symbol">&gt;</span>
+                <input type="text" id="terminal-input" class="term-input" placeholder="Type a command (e.g. skills)..." autocomplete="off" spellcheck="false" />
               </div>
             </div>
           </div>
@@ -250,86 +277,123 @@
       </div>
     </section>
 
-    <!-- 3. SKILLS SECTION -->
-    <section id="skills" class="section">
+    <!-- 3. SKILLS SECTION (Interactive 3D Quantum Sphere + Structural Matrix) -->
+    <section id="skills" class="section skills-section">
       <div class="container">
         <div class="section-header reveal">
-          <div class="section-tag">Technical Toolkit</div>
-          <h2 class="section-title">Skills &amp; Technologies</h2>
-          <p class="section-subtitle">Core languages, tools, and libraries I utilize across software engineering and data domains.</p>
+          <div class="section-tag">Interactive Matrix</div>
+          <h2 class="section-title">3D Quantum Skill Sphere</h2>
+          <p class="section-subtitle">Drag to rotate the 3D constellation. Hover or click on any node to inspect verified application details.</p>
         </div>
 
-        <div class="skills-grid reveal reveal-stagger">
-          <!-- Category 1: Programming Languages -->
-          <div class="skill-category-card">
-            <div class="skill-cat-header">
-              <div class="skill-cat-icon">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <polyline points="16 18 22 12 16 6"></polyline>
-                  <polyline points="8 6 2 12 8 18"></polyline>
-                </svg>
-              </div>
-              <h3 class="skill-cat-title">Programming Languages</h3>
-            </div>
-            <div class="skill-badges-list">
-              <span class="skill-badge">C</span>
-              <span class="skill-badge">C++</span>
-              <span class="skill-badge">Python</span>
-            </div>
+        <!-- Controls: Filters + View Toggle Switch -->
+        <div class="skills-control-bar reveal">
+          <div class="skills-3d-filters">
+            <button type="button" class="skill-3d-filter-btn active" data-filter="all">All Nodes</button>
+            <button type="button" class="skill-3d-filter-btn" data-filter="languages">Languages</button>
+            <button type="button" class="skill-3d-filter-btn" data-filter="ml">Data &amp; ML</button>
+            <button type="button" class="skill-3d-filter-btn" data-filter="web">Web Architecture</button>
+            <button type="button" class="skill-3d-filter-btn" data-filter="tools">DevOps &amp; Tools</button>
           </div>
 
-          <!-- Category 2: Web Development -->
-          <div class="skill-category-card">
-            <div class="skill-cat-header">
-              <div class="skill-cat-icon">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <circle cx="12" cy="12" r="10"></circle>
-                  <line x1="2" y1="12" x2="22" y2="12"></line>
-                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
-                </svg>
-              </div>
-              <h3 class="skill-cat-title">Web Development</h3>
-            </div>
-            <div class="skill-badges-list">
-              <span class="skill-badge">HTML5</span>
-              <span class="skill-badge">CSS3</span>
-              <span class="skill-badge">JavaScript (ES6+)</span>
-            </div>
+          <button type="button" class="skill-view-toggle" id="toggle-skill-view-btn" aria-label="Toggle between 3D sphere and matrix grid">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="7" height="7"></rect>
+              <rect x="14" y="3" width="7" height="7"></rect>
+              <rect x="14" y="14" width="7" height="7"></rect>
+              <rect x="3" y="14" width="7" height="7"></rect>
+            </svg>
+            <span>Switch to Grid View</span>
+          </button>
+        </div>
+
+        <!-- 3D Interactive Canvas & Holographic HUD Layout -->
+        <div class="skills-3d-layout reveal" id="skills-3d-wrapper">
+          <div class="skills-3d-viewport">
+            <canvas id="skills-3d-canvas"></canvas>
+            <div class="skills-3d-hint">✦ Drag to Orbit • Hover to Inspect</div>
           </div>
 
-          <!-- Category 3: Data & Machine Learning -->
-          <div class="skill-category-card">
-            <div class="skill-cat-header">
-              <div class="skill-cat-icon">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path>
-                  <path d="M22 12A10 10 0 0 0 12 2v10z"></path>
-                </svg>
-              </div>
-              <h3 class="skill-cat-title">Data &amp; Machine Learning</h3>
-            </div>
-            <div class="skill-badges-list">
-              <span class="skill-badge">NumPy</span>
-              <span class="skill-badge">Pandas</span>
-              <span class="skill-badge">Matplotlib</span>
-              <span class="skill-badge">Scikit-learn</span>
-            </div>
+          <!-- Floating Inspection HUD Card -->
+          <div class="hud-card" id="skill-hud-card">
+            <!-- Populated dynamically by skills3d.js -->
           </div>
+        </div>
 
-          <!-- Category 4: Tools & Platforms -->
-          <div class="skill-category-card">
-            <div class="skill-cat-header">
-              <div class="skill-cat-icon">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
-                </svg>
+        <!-- Fallback Structural Matrix Grid (Toggled via button) -->
+        <div class="skills-grid-wrapper" id="skills-grid-wrapper">
+          <div class="skills-grid reveal reveal-stagger">
+            <!-- Languages -->
+            <div class="skill-category-card">
+              <div class="skill-cat-header">
+                <div class="skill-cat-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                </div>
+                <h3 class="skill-cat-title">Programming Languages</h3>
               </div>
-              <h3 class="skill-cat-title">Tools &amp; Platforms</h3>
+              <div class="skill-badges-list">
+                <span class="skill-badge">C</span>
+                <span class="skill-badge">C++</span>
+                <span class="skill-badge">Python</span>
+              </div>
             </div>
-            <div class="skill-badges-list">
-              <span class="skill-badge">Git</span>
-              <span class="skill-badge">GitHub</span>
-              <span class="skill-badge">VS Code</span>
+
+            <!-- Web Dev -->
+            <div class="skill-category-card">
+              <div class="skill-cat-header">
+                <div class="skill-cat-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                  </svg>
+                </div>
+                <h3 class="skill-cat-title">Web Development</h3>
+              </div>
+              <div class="skill-badges-list">
+                <span class="skill-badge">HTML5</span>
+                <span class="skill-badge">CSS3</span>
+                <span class="skill-badge">JavaScript (ES6+)</span>
+              </div>
+            </div>
+
+            <!-- Data & ML -->
+            <div class="skill-category-card">
+              <div class="skill-cat-header">
+                <div class="skill-cat-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path>
+                    <path d="M22 12A10 10 0 0 0 12 2v10z"></path>
+                  </svg>
+                </div>
+                <h3 class="skill-cat-title">Data &amp; Machine Learning</h3>
+              </div>
+              <div class="skill-badges-list">
+                <span class="skill-badge">NumPy</span>
+                <span class="skill-badge">Pandas</span>
+                <span class="skill-badge">Matplotlib</span>
+                <span class="skill-badge">Scikit-learn</span>
+              </div>
+            </div>
+
+            <!-- Tools & Platforms -->
+            <div class="skill-category-card">
+              <div class="skill-cat-header">
+                <div class="skill-cat-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                  </svg>
+                </div>
+                <h3 class="skill-cat-title">Tools &amp; Platforms</h3>
+              </div>
+              <div class="skill-badges-list">
+                <span class="skill-badge">Git</span>
+                <span class="skill-badge">GitHub</span>
+                <span class="skill-badge">VS Code</span>
+              </div>
             </div>
           </div>
         </div>
@@ -354,22 +418,7 @@
         </div>
 
         <!-- Projects Grid Container (Populated dynamically by projects.js) -->
-        <div class="projects-grid" id="projects-grid">
-          <!-- Fallback noscript / initial loading placeholder -->
-          <noscript>
-            <article class="project-card">
-              <h3 class="project-title">AQI Prediction</h3>
-              <p class="project-description">A machine-learning project focused on Air Quality Index prediction using historical air-quality data from Kolkata and Bangalore. Includes data preprocessing, exploratory analysis, visualization, and model development.</p>
-              <div class="project-tech-stack">
-                <span class="tech-tag">Python</span>
-                <span class="tech-tag">Pandas</span>
-                <span class="tech-tag">NumPy</span>
-                <span class="tech-tag">Matplotlib</span>
-                <span class="tech-tag">Scikit-learn</span>
-              </div>
-            </article>
-          </noscript>
-        </div>
+        <div class="projects-grid" id="projects-grid"></div>
       </div>
     </section>
 
