@@ -1,6 +1,10 @@
 # Swagata Debnath — Personal Developer Portfolio
 
+<<<<<<< HEAD
 <div align="center">
+=======
+A modern, fast, accessible, and production-ready personal developer portfolio website of **Swagata Debnath** (B.Tech Information Technology student at Techno Main Salt Lake, 2025–2029).
+>>>>>>> e3870227e82c00078ef67ca921e3472537de3bab
 
   <img src="./assets/images/favicon.svg" alt="SD Logo" width="72" height="72" />
 
@@ -84,8 +88,8 @@ swagata-portfolio/
     │   └── profile-placeholder.svg # Vector avatar illustration
     └── resume/
         └── Swagata_Debnath_Resume.pdf # Printable & downloadable PDF resume
-```
 
+<<<<<<< HEAD
 ---
 
 ## ⚡ Quick Start (Running Locally)
@@ -125,3 +129,5 @@ To explore or run this project on your local machine:
 ## 📄 License
 
 This project is open-source and available under the [MIT License](LICENSE).
+=======
+>>>>>>> e3870227e82c00078ef67ca921e3472537de3bab
