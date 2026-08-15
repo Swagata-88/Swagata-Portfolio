@@ -19,7 +19,7 @@ export const projectsData = [
     description:
       "A machine-learning project focused on Air Quality Index prediction using historical air-quality data from Kolkata and Bangalore. Includes comprehensive data preprocessing, exploratory data analysis (EDA), visualization, and predictive model development.",
     technologies: ["Python", "Pandas", "NumPy", "Matplotlib", "Scikit-learn"],
-    github: "", // Currently unavailable — hidden gracefully
+    github: "https://github.com/Swagata-88/AQI-Prediction-ML",
     demo: "",
     featured: true,
   },
@@ -31,7 +31,7 @@ export const projectsData = [
     description:
       "An AI-based prototype developed during the Hack2Skill hackathon to address a real-world problem through technology. Focuses on intelligent assistance and practical digital workflows.",
     technologies: ["Artificial Intelligence", "Python", "Problem Solving"],
-    github: "", // Currently unavailable — hidden gracefully
+    github: "https://github.com/Swagata-88/helplink-ai",
     demo: "",
     featured: true,
   },
@@ -43,7 +43,7 @@ export const projectsData = [
     description:
       "A personal developer portfolio designed to showcase my education, technical skills, projects, and journey as an IT student. Built with clean, accessible, and modular vanilla web technologies.",
     technologies: ["HTML5", "CSS3", "JavaScript (ES6+)"],
-    github: "https://github.com/Swagata-88",
+    github: "https://github.com/Swagata-88/swagata-portfolio",
     demo: "#home",
     featured: true,
   },
