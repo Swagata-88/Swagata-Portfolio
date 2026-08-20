@@ -1,12 +1,12 @@
 # Swagata Debnath — Personal Developer Portfolio
 
-<<<<<<< HEAD
-<div align="center">
-=======
-A modern, fast, accessible, and production-ready personal developer portfolio website of **Swagata Debnath** (B.Tech Information Technology student at Techno Main Salt Lake, 2025–2029).
->>>>>>> e3870227e82c00078ef67ca921e3472537de3bab
 
-  <img src="./assets/images/favicon.svg" alt="SD Logo" width="72" height="72" />
+<div align="center">
+A modern, fast, accessible, and production-ready personal developer portfolio website of **Swagata Debnath** (B.Tech Information Technology student at Techno Main Salt Lake, 2025–2029).
+
+  <br><br>
+  
+  <img src="./assets/images/favicon.svg" alt="SD Logo" width="72" height="72" /><br>
 
   <h3>Modern • Fast • Responsive • Accessible</h3>
 
@@ -23,6 +23,11 @@ A modern, fast, accessible, and production-ready personal developer portfolio we
     <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
     <img src="https://img.shields.io/badge/Deployment-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
     <img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="License MIT" />
+  </p>
+  <p>
+    <a href="https://swagata-portfolio-lime.vercel.app/">🌐 Live Website</a>
+    •
+    <a href="https://github.com/Swagata-88/swagata-portfolio">💻 Source Code</a>
   </p>
 
 </div>
@@ -55,16 +60,16 @@ This repository contains the source code for my personal portfolio website. It i
 | **Styling** | Vanilla CSS3 (Custom Properties, Flexbox, Grid, Keyframes) |
 | **Logic** | Vanilla JavaScript (ES6+ Modules) |
 | **Icons & Media** | Inline SVGs & Optimized Web Assets |
-| **Hosting & CI/CD** | GitHub + Vercel Static Hosting |
+| **Hosting & Deployment** | GitHub + Vercel |
 
 ---
 
 ## 📁 Repository Structure
 
-```text
+``` text
 swagata-portfolio/
 │
-├── index.html                  # Semantic single-page structure (9 distinct sections)
+├── index.html                  # Semantic single-page portfolio structure
 ├── vercel.json                 # Static routing & security headers config
 ├── README.md                   # Project overview & documentation
 │
@@ -88,9 +93,9 @@ swagata-portfolio/
     │   └── profile-placeholder.svg # Vector avatar illustration
     └── resume/
         └── Swagata_Debnath_Resume.pdf # Printable & downloadable PDF resume
-
-<<<<<<< HEAD
+```
 ---
+
 
 ## ⚡ Quick Start (Running Locally)
 
@@ -129,5 +134,4 @@ To explore or run this project on your local machine:
 ## 📄 License
 
 This project is open-source and available under the [MIT License](LICENSE).
-=======
->>>>>>> e3870227e82c00078ef67ca921e3472537de3bab
+
