@@ -23,12 +23,14 @@ const COMMANDS = {
   → Explore the interactive 3D Skill Sphere below!`,
 
   projects: `Verified Projects:
-  1. <strong>AQI Prediction</strong> [Python, ML, Scikit-learn]
-     • Air Quality Index forecasting using Kolkata & Bangalore datasets.
-  2. <strong>HelpLink AI — Hack2Skill</strong> [AI Prototype, Hackathon]
-     • Intelligent digital assistance prototype developed during Hack2Skill.
-  3. <strong>Personal Portfolio Website</strong> [HTML5, CSS3, ES Modules]
-     • High-performance interactive developer showcase.`,
+1. <strong>AQI Prediction</strong> [Python, ML, Scikit-learn]
+   • Air Quality Index forecasting using Kolkata & Bangalore datasets.
+2. <strong>HelpLink AI - Hack2Skill</strong> [AI Prototype, Hackathon]
+   • Intelligent digital assistance prototype developed during Hack2Skill.
+3. <strong>Tic-Tac-Toe Game</strong> [HTML5, CSS3, JavaScript, Vercel]
+   • Modern browser-based game featuring two-player and CPU modes, score tracking, win and draw detection, animations, and sound effects.
+4. <strong>Personal Portfolio Website</strong> [HTML5, CSS3, ES Modules]
+   • High-performance interactive developer showcase.`,
 
   education: `Academic Credentials:
   • 2025–2029 : B.Tech in Information Technology — Techno Main Salt Lake

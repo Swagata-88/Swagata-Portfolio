@@ -18,11 +18,11 @@ document.addEventListener("DOMContentLoaded", () => {
   // Initialize all modular subsystems
   initNavigation();
   initTheme();
-  initAnimations();
   initSkills3D();
   initTerminal();
   initProjects();
   initContact();
+  initAnimations();
   
   // Re-run tilt on dynamically rendered project cards
   setTimeout(() => {

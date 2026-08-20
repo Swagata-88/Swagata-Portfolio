@@ -36,16 +36,17 @@ export const projectsData = [
     featured: true,
   },
   {
-    id: "portfolio-website",
-    title: "Personal Portfolio Website",
-    category: "web",
-    categoryLabel: "Web Development",
-    description:
-      "A personal developer portfolio designed to showcase my education, technical skills, projects, and journey as an IT student. Built with clean, accessible, and modular vanilla web technologies.",
-    technologies: ["HTML5", "CSS3", "JavaScript (ES6+)"],
-    github: "https://github.com/Swagata-88/swagata-portfolio",
-    demo: "#home",
-    featured: true,
+  id: "tic-tac-toe",
+  title: "Tic-Tac-Toe Game",
+  category: "web",
+  categoryLabel: "Web Development",
+  description:
+    "A modern browser-based Tic-Tac-Toe game featuring two-player and CPU modes, score tracking, win and draw detection, animations, and sound effects.",
+  technologies: ["HTML5", "CSS3", "JavaScript (ES6+)", "Vercel"],
+  image: "assets/images/tic-tac-toe.gif",
+  github: "https://github.com/Swagata-88/TIC-TAC-TOE",
+  demo: "https://tic-tac-toe-gamma-woad.vercel.app/",
+  featured: false,
   },
 ];
 
@@ -123,7 +124,15 @@ function renderProjects(projects, container) {
         .join("");
 
       return `
-        <article class="project-card reveal" data-category="${project.category}">
+        <article class="project-card" data-category="${project.category}">
+      ${
+        project.image
+        ? `<div class="project-image">
+            <img src="${escapeHtml(project.image)}" alt="${escapeHtml(project.title)} preview" loading="lazy">
+          </div>`
+        : ""
+      }
+
           <div>
             <div class="project-header">
               <span class="project-type-tag">${escapeHtml(project.categoryLabel)}</span>
